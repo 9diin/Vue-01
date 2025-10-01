@@ -3,7 +3,6 @@
 ### 프로젝트 생성
 
 -   Vite(비트)를 사용하여 프로젝트 생성하기 : `npm create vite@latest` <br />
--   SASS/SCSS 설치하기 : `npm install -g sass` <br />
 -   Vue Router 설치하기 : `npm install vue-router@4` <br />
 -   Vue.js 버전의 Shadcn UI 설치하기 : <br />
     [공식문서] : `https://www.shadcn-vue.com/docs/installation/vite.html`
