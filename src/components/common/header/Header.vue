@@ -18,7 +18,7 @@
                     <AvatarImage src="/assets/images/profile.svg" alt="profile" />
                     <AvatarFallback>CN</AvatarFallback>
                 </Avatar>
-                <small class="text-sm font-medium leading-none">9Diin | Do it Vue.js</small>
+                <small class="text-sm font-medium leading-none">9Diin | Do it! Vue.js</small>
             </div>
         </div>
     </header>
